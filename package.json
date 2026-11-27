@@ -1,0 +1,23 @@
+{
+  "name": "examen_node_filip",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Polskivus/Examen_Node_Filip.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Polskivus/Examen_Node_Filip/issues"
+  },
+  "homepage": "https://github.com/Polskivus/Examen_Node_Filip#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "picocolors": "^1.1.1"
+  }
+}
