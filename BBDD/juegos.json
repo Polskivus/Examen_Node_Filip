@@ -28,5 +28,116 @@
     "precio": 19.99,
     "retirado": true,
     "copiasVendidas": 0
+  },
+  {
+    "id": null,
+    "titulo": "Hades",
+    "anio": 2020,
+    "genero": "Roguelike",
+    "precio": 24.99,
+    "retirado": false,
+    "copiasVendidas": 0
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
+  },
+  {
+    "copiasVendidas": 2
   }
 ]

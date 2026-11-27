@@ -43,7 +43,7 @@ app.get("/Api/juegos/:id", (req, res) => {
 app.post("/Api/juegos", (req, res) => {
     
     const juego_nuevo = {
-        id: juegos[length] + 1,
+        id: juegos.id + 1,
         titulo: req.body.titulo,
         desarollador: req.body.desarollador,
         anio: req.body.anio,
@@ -147,7 +147,7 @@ app.post("/Api/compras", (req, res) => {
         return res.status(404).json({error: 'No existe ese juego'});
     };
 
-    if(juego.retirado = true){
+    if(juego.retirado = false){
         return res.status(409).json({error: 'El juego no esta disponible'});
     };
 
