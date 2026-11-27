@@ -18,6 +18,7 @@
   "homepage": "https://github.com/Polskivus/Examen_Node_Filip#readme",
   "dependencies": {
     "express": "^5.3.0",
+    "fs": "^0.0.1-security",
     "picocolors": "^1.1.1"
   }
 }
